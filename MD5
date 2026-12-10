@@ -209,7 +209,7 @@ bd5d5e3514b0bd3e7b7a4f31a8884764 *man/myeloma.Rd
 aafdd8dafca57b19c06c80576fbe1e34 *man/aareg.Rd
 e35360a36197b5329c58158634986efb *man/survexp.object.Rd
 1be93cf0fda18669ef9d1f60c9d9cce8 *man/rttright.Rd
-d40711d8f751851148bb50de4c7d72d3 *man/survfit.object.Rd
+5c1d165c15e7956602ade42ca13b71b5 *man/survfit.object.Rd
 a5233a7bee29ec0a04a9367a09142409 *man/yates.Rd
 3683c1dd8254d836e811dc0758851164 *man/ratetableDate.Rd
 623a8abcaced4414b2d6fa07d2c06761 *man/cgd0.Rd
@@ -266,11 +266,11 @@ cddab299dbe5d27b62297335fd99c593 *man/strata.Rd
 d1b8a6c3402a98ac167a1e00231998ff *man/udca.Rd
 f7ad3e1700d98048b288ed73d7cf11b9 *man/is.ratetable.Rd
 f2af60348e3295488be136cd83f4ad8d *NAMESPACE
-d75788fe5dfc96d0ba02d3523374d4ed *DESCRIPTION
+637571831594cd59b544b3daa3950740 *DESCRIPTION
 94e49b45d947935252dac8935c85b14f *R/coxpenal.df.R
 6200a22d7408bbe4bc84cbdd56558c45 *R/survfitTurnbull.R
 55a5daef469f6dfc4390fcac4e0284be *R/frailty.brent.R
-be2a74fd9834e0c45abe6cbb93429ddd *R/xtras.R
+b6ba0269dc148296bfbcf12f0fed8276 *R/xtras.R
 1fcf2fa1742a32ec8b5376d79b329528 *R/survcheck.R
 e8665605a5d33669245f9e7cfc14bf83 *R/royston.R
 69c1cd6a55cca3dfad2e1d65745a5692 *R/print.survdiff.R
@@ -313,7 +313,7 @@ e710be5ac09f86f3c01f14a87649116e *R/print.summary.survfit.R
 7be6340761e3d31e03751b3fe8af0628 *R/ratetableold.R
 660815936af268231f5dd93957a487f2 *R/survfitcoxph.fit.R
 3bd54c45e897334ffd3360e1c5a447f8 *R/residuals.survreg.R
-1ec70eabef2e232987f60c8ccea3e757 *R/coxph.R
+86c9622efe5663d1c453dd316a16f436 *R/coxph.R
 5e53173ae643b044e952f0c1519924fa *R/cox.zph.R
 75549a1745b5135c31ba45ad547d2009 *R/survdiff.R
 1bc2b7f9b1220c242b86cd1a678a87ed *R/is.na.coxph.penalty.R
@@ -362,10 +362,10 @@ f1c8f318572434c69c5ec8fff7b6c108 *R/print.coxph.penal.R
 d9cfefc97e4f31db1ce1d73bfb1ecc97 *R/coxph.getdata.R
 a043db06c1e28c515ea820d33d5c75c9 *R/survcondense.R
 5f1001dc011cfe0b9838aeb21561b3aa *R/model.frame.survreg.R
-9ba0203d6c0a8edc6cb551cb40819f54 *R/fromtimeline.R
+99e472e3abaf8a432d24df55d03250d5 *R/fromtimeline.R
 8ad34c53df9564b672c1925c3dc0755c *R/Surv2.R
 ffffc753ee748f4a0e8a99c5b0bd83a1 *R/coxph.control.R
-bc23d896a5cddfea5c7577ee2923f791 *R/predict.coxph.R
+6efe688a2186d9dab6f50918d290e0c1 *R/predict.coxph.R
 24c7344d40ee1f6516cece15b24072fe *R/print.aareg.R
 d05f2087d34561297f314ecaa8742792 *R/quantile.survfit.R
 f28030c2137899b0082ff4bfaf583788 *R/residuals.coxph.R
@@ -417,7 +417,7 @@ d17afcbca9b8417a5600cef459c1e542 *R/survreg.R
 64be4743e12ae62f7a01df45da3f6418 *R/neardate.R
 612d578cc5306fa3814ecdc28a9005bd *R/lines.survexp.R
 93ae7ab1ca747eb407dd9e90812e0f97 *R/summary.coxph.R
-c6e142a144766ddfaf1b48ae802f7ee8 *R/survfitKM.R
+f04d82701360c36fca3109dfd259dc1c *R/survfitKM.R
 a5fbce4916ba3ac805bf29e434eedf06 *R/print.summary.survexp.R
 5d36011b67313659495624761cc74f8b *R/summary.aareg.R
 36bb7658b3fad1887a65c23d1d7a102b *R/agsurv.R
@@ -427,7 +427,7 @@ a5fbce4916ba3ac805bf29e434eedf06 *R/print.summary.survexp.R
 ff6245013c8f8455136a12e15fc405cb *R/survConcordance.R
 71bb8b32a975d5add7bff7d5963c8ea2 *R/residuals.coxph.penal.R
 3e8ebae349953a3b7a665eecce562802 *inst/COPYRIGHTS
-ab33145c3cd20c42e91ba020f0662d04 *inst/NEWS.Rd
+e61824e6d169f15b4ca7e853efed9b26 *inst/NEWS.Rd
 c839c77a97b1f66dcb2d861d6b635f30 *inst/po/en@quot/LC_MESSAGES/survival.mo
 5a4f3d44cc2113608daa5a2228246aa2 *inst/po/en@quot/LC_MESSAGES/R-survival.mo
 f3a88658ab80add5c4c3419b81c23127 *inst/po/pl/LC_MESSAGES/survival.mo
@@ -485,6 +485,7 @@ e2b0adf5d38af756f7b0b7fb3276b54b *tests/fr_resid.R
 e98a53ae045a2c998873558384b4496f *tests/data.interval
 3ac0c633b8a841181cf8c684b333bbc4 *tests/coxsurv6.Rout.save
 3cab8ccaf10d497954942d8c07f68468 *tests/strata2.Rout.save
+04fef4904b06b4d2be4e9ac84ae14de7 *tests/label.Rout.save
 5a186c6280a341b10b7ca4ad06fb7f1b *tests/cancer.Rout.save
 1643c19eaadd1eb8c287d655a11fae13 *tests/checkSurv2.Rout.save
 02de4596b58fb4fdf0dbe5533f0b418e *tests/factor2.R
@@ -559,6 +560,7 @@ c3326a0606ec9c644fb831b429680b52 *tests/concordance3.Rout.save
 a3d4515cba9f78cd376c96c4020fa835 *tests/fr_kidney.R
 bd647c589c568219642a09e35ea05772 *tests/detail.Rout.save
 7adcf3da61f0cb888ed3ae1787d85fd5 *tests/anova.R
+5649542ed91f47364ff6bd954c1f1756 *tests/robustse.R
 e7255f452ff774596ac49bd47c37aa19 *tests/residms.R
 5650b6ef7fe76fc6ededcce78f3cd46d *tests/tiedtime.Rout.save
 446e5bf4d56882d8620281a447045f99 *tests/coxsurv5.R
@@ -571,7 +573,7 @@ ed8f93490794bde116fb2e8492404041 *tests/survreg1.R
 29d08550132c65bfde059ff1be9338aa *tests/stratatest.R
 89b730564afeac2dd1ddc6b4575a0161 *tests/tt.R
 b7b3f5d71f15320638bf2b2adaa2ad05 *tests/rttright.R
-34bed076504872ca5b71d7da78e2251d *tests/survfit1.R
+d9baacb267c4ab76e5f2a56fdd48d513 *tests/survfit1.R
 e7ee235a4b5055f2f73fcc46ee2c4074 *tests/finegray.R
 9c44d08c1462edc432d1162f6353a785 *tests/r_scale.Rout.save
 d55566a867a844f55ec6cec5e3d94c58 *tests/survSplit.Rout.save
@@ -596,6 +598,7 @@ a9309a4b9d06706290244bf54c6b8155 *tests/yates0.Rout.save
 db901a3189a296f416c63b519c5909ab *tests/pyear.R
 daae85e497b4d623a46997493dd5bc51 *tests/multi2.R
 672df5418ed229dc3e76949585e3790e *tests/r_resid.R
+f7b6c0ab82a1f1c4ea54d3210a408e41 *tests/label.R
 c0aa4eeceef1123c67d69fffea2a2929 *tests/counting.Rout.save
 29ba668ee72a7db6e1f5013311faa4b2 *tests/doaml.R
 8a73ec93544bce9816d616e1fe63bf59 *tests/coxsurv6.R
@@ -718,12 +721,12 @@ d41d8cd98f00b204e9800998ecf8427e *vigtemp/tt.Rd
 b02a7abfc9aba3946d35574506359bae *vignettes/methods.Rnw
 646b6d4b7481e2c519579d0d83673d2f *vignettes/splines.Rnw
 0f1ca788773dcad8ef5f1372722e629c *vignettes/approximate.Rnw
-e08aa5d502caab57753706f7362a3295 *vignettes/timeline.Rnw
+58fd4818d60bbf7bd37cc6c9dcfc4e19 *vignettes/timeline.Rnw
 5f0a233bbc83852d406f28858d6cacdb *vignettes/multi.Rnw
 9249199ef711afe0f8029fa967ae5ff3 *vignettes/concordance.Rnw
 13e7b379996675859cdaa57836494a5e *vignettes/adjcurve.Rnw
 cdcf57921a62ea8c23c3220ff7beb422 *vignettes/other.Rnw
-9f81352bfefd52344b020cd1ab8f029d *vignettes/compete.Rnw
+edb8c55f58ef51b67a2b1b6c4871ed53 *vignettes/compete.Rnw
 42fa945131164e12b181bb4f1e6c22c3 *vignettes/modelframe.Rnw
 e786486fd295208ebdc6a15d3fe56e5b *vignettes/tiedtimes.Rnw
 e46fabf55fa40d7f372141dafb3d0057 *vignettes/population.Rnw
