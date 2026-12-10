@@ -428,10 +428,10 @@ ff6245013c8f8455136a12e15fc405cb *R/survConcordance.R
 71bb8b32a975d5add7bff7d5963c8ea2 *R/residuals.coxph.penal.R
 3e8ebae349953a3b7a665eecce562802 *inst/COPYRIGHTS
 ab33145c3cd20c42e91ba020f0662d04 *inst/NEWS.Rd
-786de265fa78904d07d81b906cdb908f *inst/po/en@quot/LC_MESSAGES/survival.mo
-96777c4477b2cde2ac9cc387725c6aaf *inst/po/en@quot/LC_MESSAGES/R-survival.mo
+c839c77a97b1f66dcb2d861d6b635f30 *inst/po/en@quot/LC_MESSAGES/survival.mo
+5a4f3d44cc2113608daa5a2228246aa2 *inst/po/en@quot/LC_MESSAGES/R-survival.mo
 f3a88658ab80add5c4c3419b81c23127 *inst/po/pl/LC_MESSAGES/survival.mo
-57bd18c14f7823e8366b169b0042bf54 *inst/po/pl/LC_MESSAGES/R-survival.mo
+eaa75a0a560a933643e4fd59e761714a *inst/po/pl/LC_MESSAGES/R-survival.mo
 ba01ac7a9482cc481afa2bcfd8126e99 *inst/CITATION
 ff48c505c89da2fe0483b3beb05c8212 *data/nafld.rda
 7ab17e8ecd5cec219e98686f8e04edfe *data/diabetic.rda
@@ -687,9 +687,9 @@ b1143e1acf2e0718fb17ce077e75f1f7 *tests/doublecolon.R
 141f021965349738153925b32b223978 *tests/coxsurv3.Rout.save
 6a2a25754a6c6e37ed8ae5af3f6b5e34 *tests/testnull.Rout.save
 631498a5b419bf51ef70acf394617e32 *po/pl.po
-3b1151220438e3b6a16cb879d723d7d3 *po/R-pl.po
-55e6cacd59fb715b9b20eea14093d348 *po/R-survival.pot
-6dc0fda8bee3f52ba5f599424c9a4e31 *po/survival.pot
+0ebf03e3209684cee3e88ad1755df74f *po/R-pl.po
+4e3a9bd774813d48eadea1b2642bbbdb *po/R-survival.pot
+dee7de446c51f01ae002ac0f4a3dc640 *po/survival.pot
 24d53e3037dc40c31e3825757010d330 *fail/data.donnell
 a7f75523f3fb96c43a4663a0c54b82f7 *fail/young.rda
 3bca8d78e05f681a42d8c6bf17e9fe12 *fail/tsagris.R

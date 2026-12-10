@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: survival 3.8-6\n"
-"POT-Creation-Date: 2026-03-07 17:02\n"
+"Project-Id-Version: survival 3.8-13\n"
+"POT-Creation-Date: 2026-12-08 21:47\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -106,7 +106,6 @@ msgstr ""
 #: R/residuals.survfit.R: 0
 #: R/residuals.survfitcox.R: 0
 #: R/rttright.R: 0
-#: R/surv2data.R: 0
 #: R/survcheck.R: 0
 #: R/survcondense.R: 0
 #: R/survdiff.R: 0
@@ -132,7 +131,6 @@ msgstr ""
 #. R/residuals.survfit.R: gettextf("'%s' argument is required", "times")
 #. R/residuals.survfitcox.R: gettextf("'%s' argument is required", "times")
 #. R/rttright.R: gettextf("'%s' argument is required", "formula")
-#. R/surv2data.R: gettextf("'%s' argument is required", "formula")
 #. R/survcheck.R: gettextf("'%s' argument is required", "formula")
 #. R/survcheck.R: gettextf("'%s' argument is required", "id")
 #. R/survcondense.R: gettextf("'%s' argument is required", "formula")
@@ -226,10 +224,8 @@ msgstr ""
 
 #: R/survfit.coxph.R: 0
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: gettextf("'%s' must be a data frame", "newdata")
 #. R/survfit.coxphms.R: gettextf("'%s' must be a data frame", "newdata")
-#. R/survnew.R: gettextf("'%s' must be a data frame", "newdata")
 
 msgid "'%s' must be a data frame"
 msgstr ""
@@ -237,11 +233,9 @@ msgstr ""
 
 #: R/anova.coxphlist.R: 0
 #: R/coxph.R: 0
-#: R/survnew.R: 0
 #: R/tmerge.R: 0
 #. R/anova.coxphlist.R: gettextf("'%s' must be a list", "object")
 #. R/coxph.R: gettextf("'%s' must be a list", "control")
-#. R/survnew.R: gettextf("'%s' must be a list", "tdvar")
 #. R/tmerge.R: gettextf("'%s' must be a list", "options")
 
 msgid "'%s' must be a list"
@@ -250,7 +244,6 @@ msgstr ""
 
 #: R/survSplit.R: 0
 #. R/survSplit.R: gettextf("'%s' must be a variable name", "start")
-#. R/survSplit.R: gettextf("'%s' must be a variable name", "id")
 
 msgid "'%s' must be a variable name"
 msgstr ""
@@ -644,18 +637,11 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survnew.R: 0
+#: R/survfit.coxphms.R: 0
 #. R/survfit.coxph.R: stop("Failed to reconstruct the original data set")
-#. R/survnew.R: stop("Failed to reconstruct the original data set")
+#. R/survfit.coxphms.R: stop("Failed to reconstruct the original data set")
 
 msgid "Failed to reconstruct the original data set"
-msgstr ""
-
-
-#: R/survfit.coxphms.R: 0
-#. R/survfit.coxphms.R: stop("Failed to reconstruct the original data set, wrong number of rows")
-
-msgid "Failed to reconstruct the original data set, wrong number of rows"
 msgstr ""
 
 
@@ -706,22 +692,14 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("Individual survival but no variables")
-#. R/survfit.coxphms.R: stop("Individual survival but no variables")
-#. R/survnew.R: stop("Individual survival but no variables")
 
 msgid "Individual survival but no variables"
 msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("Individual=TRUE is only valid for counting process data")
-#. R/survfit.coxphms.R: stop("Individual=TRUE is only valid for counting process data")
-#. R/survnew.R: stop("Individual=TRUE is only valid for counting process data")
 
 msgid "Individual=TRUE is only valid for counting process data"
 msgstr ""
@@ -927,7 +905,9 @@ msgstr ""
 
 
 #: R/Surv.R: 0
+#: R/Surv2.R: 0
 #. R/Surv.R: warning("Invalid status value, converted to NA")
+#. R/Surv2.R: warning("Invalid status value, converted to NA")
 
 msgid "Invalid status value, converted to NA"
 msgstr ""
@@ -1133,11 +1113,7 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("Models with strata by covariate interaction terms require newdata")
-#. R/survfit.coxphms.R: stop("Models with strata by covariate interaction terms require newdata")
-#. R/survnew.R: stop("Models with strata by covariate interaction terms require newdata")
 
 msgid "Models with strata by covariate interaction terms require newdata"
 msgstr ""
@@ -1227,21 +1203,15 @@ msgstr ""
 
 #: R/survfit.coxph.R: 0
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("New data set has strata levels not found in the original")
 #. R/survfit.coxphms.R: stop("New data set has strata levels not found in the original")
-#. R/survnew.R: stop("New data set has strata levels not found in the original")
 
 msgid "New data set has strata levels not found in the original"
 msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("Newdata cannot be used when a model has frailty terms")
-#. R/survfit.coxphms.R: stop("Newdata cannot be used when a model has frailty terms")
-#. R/survnew.R: stop("Newdata cannot be used when a model has frailty terms")
 
 msgid "Newdata cannot be used when a model has frailty terms"
 msgstr ""
@@ -1558,11 +1528,7 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("Survival type of newdata does not match the fitted model")
-#. R/survfit.coxphms.R: stop("Survival type of newdata does not match the fitted model")
-#. R/survnew.R: stop("Survival type of newdata does not match the fitted model")
 
 msgid "Survival type of newdata does not match the fitted model"
 msgstr ""
@@ -1575,10 +1541,8 @@ msgid "Survreg failed."
 msgstr ""
 
 
-#: R/model.frame.coxphms.R: 0
 #: R/model.frame.survreg.R: 0
 #: R/model.matrix.coxph.R: 0
-#. R/model.frame.coxphms.R: stop("The coxph call is missing a formula!")
 #. R/model.frame.survreg.R: stop("The coxph call is missing a formula!")
 #. R/model.matrix.coxph.R: stop("The coxph call is missing a formula!")
 
@@ -1615,11 +1579,7 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("The newdata argument must be present when individual=TRUE")
-#. R/survfit.coxphms.R: stop("The newdata argument must be present when individual=TRUE")
-#. R/survnew.R: stop("The newdata argument must be present when individual=TRUE")
 
 msgid "The newdata argument must be present when individual=TRUE"
 msgstr ""
@@ -1640,11 +1600,7 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("The survfit function can not process coxph models with a tt term")
-#. R/survfit.coxphms.R: stop("The survfit function can not process coxph models with a tt term")
-#. R/survnew.R: stop("The survfit function can not process coxph models with a tt term")
 
 msgid "The survfit function can not process coxph models with a tt term"
 msgstr ""
@@ -1665,9 +1621,7 @@ msgstr ""
 
 
 #: R/coxph.R: 0
-#: R/model.matrix.coxph.R: 0
 #. R/coxph.R: stop("The tt argument must contain a function or list of functions")
-#. R/model.matrix.coxph.R: stop("The tt argument must contain a function or list of functions")
 
 msgid "The tt argument must contain a function or list of functions"
 msgstr ""
@@ -1847,9 +1801,7 @@ msgstr ""
 
 
 #: R/coxph.R: 0
-#: R/model.matrix.coxph.R: 0
 #. R/coxph.R: stop("Wrong length for tt argument")
-#. R/model.matrix.coxph.R: stop("Wrong length for tt argument")
 
 msgid "Wrong length for tt argument"
 msgstr ""
@@ -1900,9 +1852,23 @@ msgstr ""
 
 
 #: R/survSplit.R: 0
+#. R/survSplit.R: stop("a data argument is required")
+
+msgid "a data argument is required"
+msgstr ""
+
+
+#: R/survSplit.R: 0
 #. R/survSplit.R: stop("a data frame is required")
 
 msgid "a data frame is required"
+msgstr ""
+
+
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("a formula argument is required")
+
+msgid "a formula argument is required"
 msgstr ""
 
 
@@ -1937,6 +1903,13 @@ msgstr ""
 #. R/predict.coxphms.R: stop("a name given in the terms argument not found in the model")
 
 msgid "a name given in the terms argument not found in the model"
+msgstr ""
+
+
+#: R/survfit.coxphms.R: 0
+#. R/survfit.coxphms.R: stop("a newdata argument is required for multistate model predictions")
+
+msgid "a newdata argument is required for multistate model predictions"
 msgstr ""
 
 
@@ -2099,6 +2072,13 @@ msgstr ""
 
 
 #: R/coxph.R: 0
+#. R/coxph.R: stop("all observations deleted due to missing")
+
+msgid "all observations deleted due to missing"
+msgstr ""
+
+
+#: R/coxph.R: 0
 #. R/coxph.R: stop("all observations deleted due to missing values")
 
 msgid "all observations deleted due to missing values"
@@ -2114,10 +2094,8 @@ msgstr ""
 
 #: R/survfit.coxph.R: 0
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("all rows of newdata have missing values")
 #. R/survfit.coxphms.R: stop("all rows of newdata have missing values")
-#. R/survnew.R: stop("all rows of newdata have missing values")
 
 msgid "all rows of newdata have missing values"
 msgstr ""
@@ -2127,6 +2105,13 @@ msgstr ""
 #. R/parsecovar.R: stop("an element of the formula list is not a formula")
 
 msgid "an element of the formula list is not a formula"
+msgstr ""
+
+
+#: R/survSplit.R: 0
+#. R/survSplit.R: stop("an id statement is required")
+
+msgid "an id statement is required"
 msgstr ""
 
 
@@ -2202,6 +2187,13 @@ msgid "argument must be a cox model"
 msgstr ""
 
 
+#: R/survfit.coxphms.R: 0
+#. R/survfit.coxphms.R: stop("argument must be a coxphms object")
+
+msgid "argument must be a coxphms object"
+msgstr ""
+
+
 #: R/residuals.survfit.R: 0
 #. R/residuals.survfit.R: stop("argument must be a survfit object")
 
@@ -2224,9 +2216,9 @@ msgstr ""
 
 
 #: R/cox.zph.R: 0
-#. R/cox.zph.R: stop("argument must be the result of Cox model fit")
+#. R/cox.zph.R: stop("argument must be the result of a coxph or coxme fit")
 
-msgid "argument must be the result of Cox model fit"
+msgid "argument must be the result of a coxph or coxme fit"
 msgstr ""
 
 
@@ -2321,20 +2313,6 @@ msgid "cannot have both ylim and ymin arguments"
 msgstr ""
 
 
-#: R/survfit.R: 0
-#. R/survfit.R: stop("cannot use both the etype and istate arguments")
-
-msgid "cannot use both the etype and istate arguments"
-msgstr ""
-
-
-#: R/survfit.R: 0
-#. R/survfit.R: stop("cannot use both the etype argument and mstate survival type")
-
-msgid "cannot use both the etype argument and mstate survival type"
-msgstr ""
-
-
 #: R/royston.R: 0
 #. R/royston.R: stop("cannot use newdata for a model with tt() terms")
 
@@ -2363,6 +2341,22 @@ msgid "cannot yet handle models with tt terms"
 msgstr ""
 
 
+#: R/survSplit.R: 0
+#. R/survSplit.R: stop("not valid for ", attr(Y, "type"), " censored survival data")
+
+msgid "censored survival data"
+msgstr ""
+
+
+#: R/residuals.coxph.R: 0
+#: R/residuals.coxphms.R: 0
+#. R/residuals.coxph.R: stop("changing to an unrecognized na.action type")
+#. R/residuals.coxphms.R: stop("changing to an unrecognized na.action type")
+
+msgid "changing to an unrecognized na.action type"
+msgstr ""
+
+
 #: R/survfit.R: 0
 #. R/survfit.R: stop("cluster appears as both an argument and a model term")
 
@@ -2387,17 +2381,6 @@ msgstr ""
 #. R/survfitKM.R: warning("cluster specified with robust=FALSE, cluster ignored")
 
 msgid "cluster specified with robust=FALSE, cluster ignored"
-msgstr ""
-
-
-#: R/coxph.R: 0
-#: R/survcheck.R: 0
-#: R/survfit.R: 0
-#. R/coxph.R: stop("cluster() cannot appear in the model statement")
-#. R/survcheck.R: stop("cluster() cannot appear in the model statement")
-#. R/survfit.R: stop("cluster() cannot appear in the model statement")
-
-msgid "cluster() cannot appear in the model statement"
 msgstr ""
 
 
@@ -2439,15 +2422,6 @@ msgstr ""
 #. R/cch.R: stop("cohort.size and stratum do not match")
 
 msgid "cohort.size and stratum do not match"
-msgstr ""
-
-
-#: R/residuals.coxph.R: 0
-#: R/residuals.coxphms.R: 0
-#. R/residuals.coxph.R: stop("collapse and expansion of missing are mutually exclusive")
-#. R/residuals.coxphms.R: stop("collapse and expansion of missing are mutually exclusive")
-
-msgid "collapse and expansion of missing are mutually exclusive"
 msgstr ""
 
 
@@ -2541,12 +2515,10 @@ msgstr ""
 #: R/survfit.coxphms.R: 0
 #: R/survfitAJ.R: 0
 #: R/survfitKM.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("ctype must be 1 or 2")
 #. R/survfit.coxphms.R: stop("ctype must be 1 or 2")
 #. R/survfitAJ.R: stop("ctype must be 1 or 2")
 #. R/survfitKM.R: stop("ctype must be 1 or 2")
-#. R/survnew.R: stop("ctype must be 1 or 2")
 
 msgid "ctype must be 1 or 2"
 msgstr ""
@@ -2611,6 +2583,13 @@ msgid "data contains an infinite predictor"
 msgstr ""
 
 
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("data does not appear to be timeline data")
+
+msgid "data does not appear to be timeline data"
+msgstr ""
+
+
 #: R/summary.survfit.R: 0
 #. R/summary.survfit.R: stop("no points selected for one or more curves,", " data error (?) or consider using the extend argument")
 
@@ -2625,6 +2604,15 @@ msgid "data has a date type variable, but the reference ratetable is not a date 
 msgstr ""
 
 
+#: R/coxph.R: 0
+#: R/survfit.R: 0
+#. R/coxph.R: stop("data set fails survcheck for one or more subjects")
+#. R/survfit.R: stop("data set fails survcheck for one or more subjects")
+
+msgid "data set fails survcheck for one or more subjects"
+msgstr ""
+
+
 #: R/model.frame.survfit.R: 0
 #: R/residuals.survfit.R: 0
 #: R/survfit.R: 0
@@ -2633,13 +2621,6 @@ msgstr ""
 #. R/survfit.R: stop("data set has no non-missing observations")
 
 msgid "data set has no non-missing observations"
-msgstr ""
-
-
-#: R/coxph.R: 0
-#. R/coxph.R: stop("data set has overlapping intervals for one or more subjects")
-
-msgid "data set has overlapping intervals for one or more subjects"
 msgstr ""
 
 
@@ -2699,10 +2680,10 @@ msgid "dosum=TRUE requires the times to be increasing"
 msgstr ""
 
 
-#: R/surv2data.R: 0
-#. R/surv2data.R: stop("duplicated time values for a single id")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("duplicated time for an id")
 
-msgid "duplicated time values for a single id"
+msgid "duplicated time for an id"
 msgstr ""
 
 
@@ -2729,6 +2710,13 @@ msgid "either a times argument or a response is needed"
 msgstr ""
 
 
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("element of yname conflicts with an existing name in the data")
+
+msgid "element of yname conflicts with an existing name in the data"
+msgstr ""
+
+
 #: R/coxph.control.R: 0
 #. R/coxph.control.R: stop("eps must be > 0")
 
@@ -2749,13 +2737,6 @@ msgstr ""
 #. R/finegray.R: stop("etype argument has a state that is not in the data")
 
 msgid "etype argument has a state that is not in the data"
-msgstr ""
-
-
-#: R/survfit.R: 0
-#. R/survfit.R: stop("etype argument incompatable with survival type")
-
-msgid "etype argument incompatable with survival type"
 msgstr ""
 
 
@@ -2780,8 +2761,8 @@ msgid "event variable %s no longer matches it's original class"
 msgstr ""
 
 
-#: R/surv2data.R: 0
-#. R/surv2data.R: stop("everyone or no one should have an initial state")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("everyone or no one should have an initial state")
 
 msgid "everyone or no one should have an initial state"
 msgstr ""
@@ -2795,9 +2776,7 @@ msgstr ""
 
 
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxphms.R: stop("failed to rebuild the data set")
-#. R/survnew.R: stop("failed to rebuild the data set")
 
 msgid "failed to rebuild the data set"
 msgstr ""
@@ -2870,8 +2849,8 @@ msgid "formula must have a Surv response"
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("formula, data, and id arguments are required")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("formula, data, and id arguments are required")
 
 msgid "formula, data, and id arguments are required"
 msgstr ""
@@ -2913,7 +2892,9 @@ msgstr ""
 
 
 #: R/cox.zph.R: 0
+#: R/predict.coxph.R: 0
 #. R/cox.zph.R: stop("function not defined for models with tt() terms")
+#. R/predict.coxph.R: stop("function not defined for models with tt() terms")
 
 msgid "function not defined for models with tt() terms"
 msgstr ""
@@ -2926,8 +2907,8 @@ msgid "function requires a survfit object"
 msgstr ""
 
 
-#: R/surv2data.R: 0
-#. R/surv2data.R: stop("id and time cannot be missing")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("id and time cannot be missing")
 
 msgid "id and time cannot be missing"
 msgstr ""
@@ -2942,8 +2923,8 @@ msgid "id is required for start-stop data"
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("id must be a simple variable name")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("id must be a simple variable name")
 
 msgid "id must be a simple variable name"
 msgstr ""
@@ -2953,6 +2934,15 @@ msgstr ""
 #. R/survfitKM.R: stop("id or cluster option required")
 
 msgid "id or cluster option required"
+msgstr ""
+
+
+#: R/fromtimeline.R: 0
+#: R/survfit.R: 0
+#. R/fromtimeline.R: stop("id statement is required")
+#. R/survfit.R: stop("id statement is required")
+
+msgid "id statement is required"
 msgstr ""
 
 
@@ -2992,20 +2982,9 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("id=NULL is an invalid argument")
-#. R/survfit.coxphms.R: stop("id=NULL is an invalid argument")
-#. R/survnew.R: stop("id=NULL is an invalid argument")
 
 msgid "id=NULL is an invalid argument"
-msgstr ""
-
-
-#: R/timeline.R: 0
-#. R/timeline.R: warning("identifiers with only 1 row were removed")
-
-msgid "identifiers with only 1 row were removed"
 msgstr ""
 
 
@@ -3062,8 +3041,8 @@ msgid "influence argument must be numeric or logical"
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("initial data is not in (time1, time2) form")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("initial data is not in (time1, time2) form")
 
 msgid "initial data is not in (time1, time2) form"
 msgstr ""
@@ -3122,14 +3101,10 @@ msgstr ""
 #: R/lines.survfit.R: 0
 #: R/plot.survfit.R: 0
 #: R/points.survfit.R: 0
-#: R/residuals.coxph.R: 0
-#: R/residuals.coxphms.R: 0
 #. R/aareg.taper.R: gettextf("invalid '%s' argument", "taper")
 #. R/lines.survfit.R: gettextf("invalid '%s' argument", "fun")
 #. R/plot.survfit.R: gettextf("invalid '%s' argument", "fun")
 #. R/points.survfit.R: gettextf("invalid '%s' argument", "fun")
-#. R/residuals.coxph.R: gettextf("invalid '%s' argument", "na.action")
-#. R/residuals.coxphms.R: gettextf("invalid '%s' argument", "na.action")
 
 msgid "invalid '%s' argument"
 msgstr ""
@@ -3144,10 +3119,7 @@ msgstr ""
 #: R/pspline.R: 0
 #: R/rttright.R: 0
 #: R/summary.survfit.R: 0
-#: R/surv2data.R: 0
-#: R/survcheck.R: 0
 #: R/survdiff.R: 0
-#: R/survfit.R: 0
 #: R/survfitAJ.R: 0
 #: R/survfitKM.R: 0
 #: R/tmerge.R: 0
@@ -3162,10 +3134,7 @@ msgstr ""
 #. R/pspline.R: gettextf("invalid '%s' value", "Boundary.knots")
 #. R/rttright.R: gettextf("invalid '%s' value", "timefix")
 #. R/summary.survfit.R: gettextf("invalid '%s' value", "rmean")
-#. R/surv2data.R: gettextf("invalid '%s' value", "id")
-#. R/survcheck.R: gettextf("invalid '%s' value", "timefix")
 #. R/survdiff.R: gettextf("invalid '%s' value", "timefix")
-#. R/survfit.R: gettextf("invalid '%s' value", "timefix")
 #. R/survfitAJ.R: gettextf("invalid '%s' value", "type")
 #. R/survfitKM.R: gettextf("invalid '%s' value", "type")
 #. R/tmerge.R: gettextf("invalid '%s' value", "status")
@@ -3241,6 +3210,13 @@ msgid "invalid probability"
 msgstr ""
 
 
+#: R/Surv2.R: 0
+#. R/Surv2.R: stop("invalid status")
+
+msgid "invalid status"
+msgstr ""
+
+
 #: R/survfit.R: 0
 #. R/survfit.R: stop("invalid survfit object")
 
@@ -3287,6 +3263,31 @@ msgid "invalid terms component of object"
 msgstr ""
 
 
+#: R/survSplit.R: 0
+#. R/survSplit.R: stop("invalid value for id")
+
+msgid "invalid value for id"
+msgstr ""
+
+
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("invalid value for repeated option")
+
+msgid "invalid value for repeated option"
+msgstr ""
+
+
+#: R/survSplit.R: 0
+#: R/survcheck.R: 0
+#: R/survfit.R: 0
+#. R/survSplit.R: stop("invalid value for timefix option")
+#. R/survcheck.R: stop("invalid value for timefix option")
+#. R/survfit.R: stop("invalid value for timefix option")
+
+msgid "invalid value for timefix option"
+msgstr ""
+
+
 #: R/cox.zph.R: 0
 #. R/cox.zph.R: stop("invalid variable requested")
 
@@ -3298,13 +3299,6 @@ msgstr ""
 #. R/xtras.R: stop("invalid variable type")
 
 msgid "invalid variable type"
-msgstr ""
-
-
-#: R/timeline.R: 0
-#. R/timeline.R: stop("istate option duplicates an existing variable")
-
-msgid "istate option duplicates an existing variable"
 msgstr ""
 
 
@@ -3336,9 +3330,7 @@ msgid "layout must be a numeric vector or matrix"
 msgstr ""
 
 
-#: R/survSplit.R: 0
 #: R/survcondense.R: 0
-#. R/survSplit.R: stop("left hand side not recognized")
 #. R/survcondense.R: stop("left hand side not recognized")
 
 msgid "left hand side not recognized"
@@ -3595,9 +3587,7 @@ msgstr ""
 
 
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxphms.R: stop("multi-state survival requires a newdata argument")
-#. R/survnew.R: stop("multi-state survival requires a newdata argument")
 
 msgid "multi-state survival requires a newdata argument"
 msgstr ""
@@ -3673,13 +3663,6 @@ msgid "no information available using start.time = %s."
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("no observation should start in a censored state")
-
-msgid "no observation should start in a censored state"
-msgstr ""
-
-
 #: R/survfitAJ.R: 0
 #. R/survfitAJ.R: stop("no one at risk for one of the curves, at the default time 0; specify a start.time")
 
@@ -3733,10 +3716,8 @@ msgstr ""
 
 #: R/survfit.coxph.R: 0
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("not able to create a curve for models that contain an interaction without the lower order effect")
 #. R/survfit.coxphms.R: stop("not able to create a curve for models that contain an interaction without the lower order effect")
-#. R/survnew.R: stop("not able to create a curve for models that contain an interaction without the lower order effect")
 
 msgid "not able to create a curve for models that contain an interaction without the lower order effect"
 msgstr ""
@@ -3771,14 +3752,14 @@ msgstr ""
 
 
 #: R/survSplit.R: 0
-#. R/survSplit.R: gettextf("not valid for %s censored survival data", attr(Y, "type"))
+#. R/survSplit.R: stop("not valid for ", attr(Y, "type"), " censored survival data")
 
-msgid "not valid for %s censored survival data"
+msgid "not valid for"
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("not valid for interval censored or left censored data")
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("not valid for interval censored or left censored data")
 
 msgid "not valid for interval censored or left censored data"
 msgstr ""
@@ -3892,13 +3873,6 @@ msgid "only the first endpoint was used"
 msgstr ""
 
 
-#: R/timeline.R: 0
-#. R/timeline.R: stop("only valid for a right censored response")
-
-msgid "only valid for a right censored response"
-msgstr ""
-
-
 #: R/parsecovar.R: 0
 #. R/parsecovar.R: gettextf("option not recognized in a covariates formula: %s",     paste(ff[is.na(index)], collapse = ", "))
 
@@ -3942,6 +3916,13 @@ msgstr ""
 #. R/yates.R: stop("population=factorial only applies if all the adjusting terms are categorical")
 
 msgid "population=factorial only applies if all the adjusting terms are categorical"
+msgstr ""
+
+
+#: R/predict.coxphms.R: 0
+#. R/predict.coxphms.R: stop("predict.coxphms not complete for type expected, survival and terms")
+
+msgid "predict.coxphms not complete for type expected, survival and terms"
 msgstr ""
 
 
@@ -4031,13 +4012,6 @@ msgid "requested time points are beyond the end of one or more curves"
 msgstr ""
 
 
-#: R/residuals.coxphms.R: 0
-#. R/residuals.coxphms.R: paste(otype, "residuals are not available for the exact method")
-
-msgid "residuals are not available for the exact method"
-msgstr ""
-
-
 #: R/residuals.survfit.R: 0
 #. R/residuals.survfit.R: stop("residuals for interval-censored data are not available")
 
@@ -4066,6 +4040,13 @@ msgid "residuals not available for a subscripted survfit object"
 msgstr ""
 
 
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("response cannot be of counting process type")
+
+msgid "response cannot be of counting process type"
+msgstr ""
+
+
 #: R/survcondense.R: 0
 #. R/survcondense.R: stop("response cannot have missing values")
 
@@ -4074,22 +4055,15 @@ msgstr ""
 
 
 #: R/brier.R: 0
+#: R/fromtimeline.R: 0
 #: R/rttright.R: 0
 #: R/survcondense.R: 0
-#: R/timeline.R: 0
 #. R/brier.R: stop("response must be a Surv object")
+#. R/fromtimeline.R: stop("response must be a Surv object")
 #. R/rttright.R: stop("response must be a Surv object")
 #. R/survcondense.R: stop("response must be a Surv object")
-#. R/timeline.R: stop("response must be a Surv object")
 
 msgid "response must be a Surv object"
-msgstr ""
-
-
-#: R/surv2data.R: 0
-#. R/surv2data.R: stop("response must be a Surv2 object")
-
-msgid "response must be a Surv2 object"
 msgstr ""
 
 
@@ -4098,6 +4072,7 @@ msgstr ""
 #: R/cch.R: 0
 #: R/coxph.R: 0
 #: R/finegray.R: 0
+#: R/fromtimeline.R: 0
 #: R/survcheck.R: 0
 #: R/survdiff.R: 0
 #: R/survfit.R: 0
@@ -4108,6 +4083,7 @@ msgstr ""
 #. R/cch.R: stop("response must be a survival object")
 #. R/coxph.R: stop("response must be a survival object")
 #. R/finegray.R: stop("response must be a survival object")
+#. R/fromtimeline.R: stop("response must be a survival object")
 #. R/survcheck.R: stop("response must be a survival object")
 #. R/survdiff.R: stop("response must be a survival object")
 #. R/survfit.R: stop("response must be a survival object")
@@ -4163,6 +4139,13 @@ msgstr ""
 #. R/print.pyears.R: stop("scale must be a value > 0")
 
 msgid "scale must be a value > 0"
+msgstr ""
+
+
+#: R/survfit.coxphms.R: 0
+#. R/survfit.coxphms.R: warning("se.fit not yet implemented for multistate coxph models")
+
+msgid "se.fit not yet implemented for multistate coxph models"
 msgstr ""
 
 
@@ -4244,9 +4227,7 @@ msgstr ""
 
 
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxphms.R: stop("start.time has removed all observations")
-#. R/survnew.R: stop("start.time has removed all observations")
 
 msgid "start.time has removed all observations"
 msgstr ""
@@ -4264,13 +4245,11 @@ msgstr ""
 #: R/survfit.matrix.R: 0
 #: R/survfitAJ.R: 0
 #: R/survfitKM.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("start.time must be a single numeric value")
 #. R/survfit.coxphms.R: stop("start.time must be a single numeric value")
 #. R/survfit.matrix.R: stop("start.time must be a single numeric value")
 #. R/survfitAJ.R: stop("start.time must be a single numeric value")
 #. R/survfitKM.R: stop("start.time must be a single numeric value")
-#. R/survnew.R: stop("start.time must be a single numeric value")
 
 msgid "start.time must be a single numeric value"
 msgstr ""
@@ -4337,12 +4316,10 @@ msgstr ""
 #: R/survfit.coxphms.R: 0
 #: R/survfitAJ.R: 0
 #: R/survfitKM.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: stop("stype must be 1 or 2")
 #. R/survfit.coxphms.R: stop("stype must be 1 or 2")
 #. R/survfitAJ.R: stop("stype must be 1 or 2")
 #. R/survfitKM.R: stop("stype must be 1 or 2")
-#. R/survnew.R: stop("stype must be 1 or 2")
 
 msgid "stype must be 1 or 2"
 msgstr ""
@@ -4523,6 +4500,13 @@ msgid "termmatch failure 2"
 msgstr ""
 
 
+#: R/attrassign.R: 0
+#. R/attrassign.R: stop("terms argument is not a terms object")
+
+msgid "terms argument is not a terms object"
+msgstr ""
+
+
 #: R/print.pyears.R: 0
 #. R/print.pyears.R: gettextf("the %s argument(s) must be single logical values",     paste(tname[!temp], collapse = ", "))
 
@@ -4531,9 +4515,7 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
 #. R/survfit.coxph.R: warning("the 'id' option supersedes 'individual'")
-#. R/survfit.coxphms.R: warning("the 'id' option supersedes 'individual'")
 
 msgid "the 'id' option supersedes 'individual'"
 msgstr ""
@@ -4546,10 +4528,24 @@ msgid "the basehaz function is not implemented for multi-state models"
 msgstr ""
 
 
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("the data argument is required")
+
+msgid "the data argument is required"
+msgstr ""
+
+
 #: R/tmerge.R: 0
 #. R/tmerge.R: stop("the data1, data2, and id arguments are required")
 
 msgid "the data1, data2, and id arguments are required"
+msgstr ""
+
+
+#: R/survfit.R: 0
+#. R/survfit.R: stop("the etype argument is no longer supported, use a factor as the status variable")
+
+msgid "the etype argument is no longer supported, use a factor as the status variable"
 msgstr ""
 
 
@@ -4567,10 +4563,15 @@ msgid "the following arguments passed to 'anova.coxph()' are invalid and dropped
 msgstr ""
 
 
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("the id argument is required")
+
+msgid "the id argument is required"
+msgstr ""
+
+
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
 #. R/survfit.coxph.R: stop("the id option only makes sense with new data")
-#. R/survfit.coxphms.R: stop("the id option only makes sense with new data")
 
 msgid "the id option only makes sense with new data"
 msgstr ""
@@ -4584,20 +4585,16 @@ msgstr ""
 
 
 #: R/survfit.coxph.R: 0
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: warning("the model contains interactions; the default curve based on columm means of the X matrix is almost certainly not useful. Consider adding a newdata argument.")
-#. R/survfit.coxphms.R: warning("the model contains interactions; the default curve based on columm means of the X matrix is almost certainly not useful. Consider adding a newdata argument.")
-#. R/survnew.R: warning("the model contains interactions; the default curve based on columm means of the X matrix is almost certainly not useful. Consider adding a newdata argument.")
 
 msgid "the model contains interactions; the default curve based on columm means of the X matrix is almost certainly not useful. Consider adding a newdata argument."
 msgstr ""
 
 
 #: R/survSplit.R: 0
-#. R/survSplit.R: stop("the model must have a Surv object as the response")
+#. R/survSplit.R: stop("the model must have a Surv or Surv2 object as the response")
 
-msgid "the model must have a Surv object as the response"
+msgid "the model must have a Surv or Surv2 object as the response"
 msgstr ""
 
 
@@ -4629,13 +4626,6 @@ msgid "the statedata data set must contain a variable 'state'"
 msgstr ""
 
 
-#: R/survSplit.R: 0
-#. R/survSplit.R: stop("the suggested id name is already present")
-
-msgid "the suggested id name is already present"
-msgstr ""
-
-
 #: R/survfit.R: 0
 #. R/survfit.R: stop("the survfit function requires a formula as its first argument")
 
@@ -4651,9 +4641,9 @@ msgstr ""
 
 
 #: R/coxph.R: 0
-#. R/coxph.R: stop("the tt() transform is not implemented for multi-state or Surv2 models")
+#. R/coxph.R: stop("the tt() transform is not implemented for multi-state models")
 
-msgid "the tt() transform is not implemented for multi-state or Surv2 models"
+msgid "the tt() transform is not implemented for multi-state models"
 msgstr ""
 
 
@@ -4678,12 +4668,10 @@ msgid "there are subjects with multiple weights"
 msgstr ""
 
 
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
-#. R/survfit.coxphms.R: stop("time dependent survival curves are not supported for multistate")
-#. R/survnew.R: stop("time dependent survival curves are not supported for multistate")
+#: R/coxph.R: 0
+#. R/coxph.R: stop("ties='exact' not supported for multistate")
 
-msgid "time dependent survival curves are not supported for multistate"
+msgid "ties='exact' not supported for multistate"
 msgstr ""
 
 
@@ -4725,6 +4713,13 @@ msgstr ""
 #. R/tmerge.R: stop("tmerge object has been modified, size")
 
 msgid "tmerge object has been modified, size"
+msgstr ""
+
+
+#: R/survSplit.R: 0
+#. R/survSplit.R: stop("trouble making new names, left hand side not recognized")
+
+msgid "trouble making new names, left hand side not recognized"
 msgstr ""
 
 
@@ -4777,12 +4772,17 @@ msgid "two data sets are required"
 msgstr ""
 
 
+#: R/survSplit.R: 0
+#. R/survSplit.R: attr(Y, "type")
+
+msgid "type"
+msgstr ""
+
+
 #: R/survfit.coxph.R: 0
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxph.R: warning("type argument ignored")
 #. R/survfit.coxphms.R: warning("type argument ignored")
-#. R/survnew.R: warning("type argument ignored")
 
 msgid "type argument ignored"
 msgstr ""
@@ -4809,13 +4809,6 @@ msgid "type= 'mstate' is deprecated, use a factor variable as status"
 msgstr ""
 
 
-#: R/cox.zph.R: 0
-#. R/cox.zph.R: stop("unexpected assign component")
-
-msgid "unexpected assign component"
-msgstr ""
-
-
 #: R/yates.R: 0
 #. R/yates.R: stop("unknown population")
 
@@ -4834,15 +4827,6 @@ msgid "unknown type"
 msgstr ""
 
 
-#: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
-#. R/survfit.coxphms.R: stop("unrecognized initial state, data changed?")
-#. R/survnew.R: stop("unrecognized initial state, data changed?")
-
-msgid "unrecognized initial state, data changed?"
-msgstr ""
-
-
 #: R/survfit.R: 0
 #. R/survfit.R: stop("unrecognized survival type")
 
@@ -4858,9 +4842,7 @@ msgstr ""
 
 
 #: R/survfit.coxphms.R: 0
-#: R/survnew.R: 0
 #. R/survfit.coxphms.R: stop("using a covariate path is not supported for multi-state")
-#. R/survnew.R: stop("using a covariate path is not supported for multi-state")
 
 msgid "using a covariate path is not supported for multi-state"
 msgstr ""
@@ -4917,12 +4899,10 @@ msgstr ""
 
 #: R/brier.R: 0
 #: R/coxph.R: 0
-#: R/model.matrix.coxph.R: 0
 #: R/rttright.R: 0
 #: R/survfit.R: 0
 #. R/brier.R: stop("weights must be finite")
 #. R/coxph.R: stop("weights must be finite")
-#. R/model.matrix.coxph.R: stop("weights must be finite")
 #. R/rttright.R: stop("weights must be finite")
 #. R/survfit.R: stop("weights must be finite")
 
@@ -4987,6 +4967,13 @@ msgstr ""
 #. R/xtras.R: stop("wrong length for x or id")
 
 msgid "wrong length for x or id"
+msgstr ""
+
+
+#: R/fromtimeline.R: 0
+#. R/fromtimeline.R: stop("wrong length for yname")
+
+msgid "wrong length for yname"
 msgstr ""
 
 
