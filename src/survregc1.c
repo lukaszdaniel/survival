@@ -57,7 +57,7 @@ double survregc1(int n,          int nvar,      int nstrat,     int whichcase,
 		 double *beta,   int dist,      int *strat,     double *offset,
 		 double *time1,  double *time2, double *status, double *wt,
 		 double **covar, double **imat, double **JJ,    double *u, 
-		 SEXP expr,      SEXP rho,      double *dummy,  int nf,
+		 SEXP /*expr*/,      SEXP /*rho*/,      double * /*dummy*/,  int nf,
 		 int *frail,     double *fdiag, double *jdiag ) {
     
     int person, i,j,k;

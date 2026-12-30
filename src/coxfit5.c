@@ -3,12 +3,12 @@
 **   from call to call so as to speed up the process.  The x-matrix itself
 **   is the most important of these.
 **
-** coxfit5_a: Entry and intial iteration step for beta=initial, theta=0
+** coxfit5a: Entry and intial iteration step for beta=initial, theta=0
 **              (no frailty)
 **            Most of the same arguments as coxfit2.
 **            Allocate and save arrays in static locations.
-** coxfit5_b: Iterate to convergence given an initial value.
-** coxfit5_c: Compute residuals and release the saved memory.
+** coxfit5b: Iterate to convergence given an initial value.
+** coxfit5c: Compute residuals and release the saved memory.
 **
 **     McGilchrist's method for frailty with a fixed theta, but for
 **     space savings I assume that many elements of imat are zero
@@ -91,13 +91,13 @@ static int    *zflag;
 
 static double **cmatrix(double *, int, int);
 
-void coxfit5_a(int  *nusedx,     int  *nvarx,     double *yy, 
+void coxfit5a(int  *nusedx,     int  *nvarx,     double *yy, 
 	       double *covar2,   double *offset2, double *weights2,
 	       int  *strata,     int  *sorted,    double *means, 
                double *beta,     double *u,       double *loglik, 
 	       int  *methodx,    int  *ptype2,    int  *pdiag2,
 	       int  *nfrail,     int  *frail2,
-               void *fexpr1,     void *fexpr2,    void *rho,
+               void * /*fexpr1*/,     void *fexpr2,    void *rho,
 	       int  *docenter) {
 
     int i,j,k, p, istrat;
@@ -284,7 +284,7 @@ void coxfit5_a(int  *nusedx,     int  *nvarx,     double *yy,
 /*
 ** This call is used for iteration
 */
-void coxfit5_b(int  *maxiter, int  *nusedx, int  *nvarx, 
+void coxfit5b(int  *maxiter, int  *nusedx, int  *nvarx, 
 	       int  *strata, double *beta, double *u,
 	       double *imat2,  double *jmat2, double *loglik, 
 	       int  *flag,  double *eps, double *tolerch, int  *methodx, 
@@ -568,7 +568,7 @@ static void cmatrix_free(double **data)
     }
 
 
-void coxfit5_c (int  *nusedx, int  *nvar, int  *strata, int  *methodx, 
+void coxfit5c(int  *nusedx, int  *nvar, int  *strata, int  *methodx, 
 		double *expect) {
     double hazard, 
            denom,

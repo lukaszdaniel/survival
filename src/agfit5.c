@@ -94,11 +94,11 @@ void agfit5a(int  *nusedx, int  *nvarx, double *yy,
 	       double *covar2, double *offset2,
 	       double *weights2, 
 	       int    *strata,  int    *sort,
-	       double *means, double *beta, double *u, 
+	       double *means, double *beta, double * /*u*/, 
 	       double *loglik, 
 	       int  *methodx, int  *ptype2, int  *pdiag2,
 	       int  *nfrail,  int  *frail2,
-               void *fexpr1, void *fexpr2, void *rho,
+               void * /*fexpr1*/, void *fexpr2, void *rho,
 	       int  *docenter) {
 
     int i,j,k, person;

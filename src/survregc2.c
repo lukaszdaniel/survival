@@ -14,7 +14,7 @@
 #define SMALL -200  /* exp(-200) is a really small loglik */
 
 double survregc2(int n,          int nvar,     int nstrat,      int whichcase,
-		 double *beta,   int dist,     int *strat,     double *offset,
+		 double *beta,   int /*dist*/,     int *strat,     double *offset,
 		 double *time1,  double *time2, double *status, double *wt,
 		 double **covar, double **imat, double **JJ,    double *u, 
 		 SEXP expr,      SEXP rho,      double *z,      int nf,

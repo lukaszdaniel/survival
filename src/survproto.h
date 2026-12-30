@@ -99,7 +99,7 @@ SEXP coxexact(SEXP maxiter2,  SEXP y2,
               SEXP covar2,    SEXP offset2, SEXP strata2,
               SEXP ibeta,     SEXP eps2,    SEXP toler2) ;
  
-void coxfit5_a(int *nusedx,     int *nvarx,      double *yy, 
+void coxfit5a(int *nusedx,     int *nvarx,      double *yy, 
  	       double *covar2,  double *offset2, double *weights2, 
 	       int   *strata,   int   *sort,     double *means,   
                double *beta,    double *u,       double *loglik, 
@@ -108,7 +108,7 @@ void coxfit5_a(int *nusedx,     int *nvarx,      double *yy,
                void *fexpr1,    void *fexpr2,    void *rho,
 	       int  *docenter) ;
 
-void coxfit5_b( int *maxiter,   int *nusedx,     int *nvarx, 
+void coxfit5b( int *maxiter,   int *nusedx,     int *nvarx, 
 	        int *strata,    double *beta,    double *u,
 	        double *imat2,  double *jmat2,   double *loglik, 
 	        int *flag,      double *eps,     double *tolerch, 
@@ -116,7 +116,7 @@ void coxfit5_b( int *maxiter,   int *nusedx,     int *nvarx,
 	        double *fdiag,
                 void *fexpr1,   void *fexpr2,    void *rho);
 
-void coxfit5_c(int *nusedx,   int *nvar,    int *strata,
+void coxfit5c(int *nusedx,   int *nvar,    int *strata,
 	       int *methodx,  double *expect) ;
 
 SEXP coxfit6(SEXP maxiter2,  SEXP time2,   SEXP status2, 
