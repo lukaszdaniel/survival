@@ -147,16 +147,11 @@ SEXP tmerge2(SEXP id2, SEXP time1x, SEXP nid2, SEXP ntime2) {
 	{
 	    k++;
 	}
-
-	// Continue traversing while new ID matches and new time is <= baseline time
-        while (k < n_new && (new_id[k] == baseline_id[i]) && (new_time[k] <= baseline_time[i]))
-        {
-	    index[i] = k + 1; // Set index to k+1 (R's 1-based indexing)
-	    k++;
-        }
-
-	// Only decrement k if it is greater than 0, to avoid going negative
-	if (k > 0) k--;  /* the next obs might need the same k */
+	/* try to be efficient by not restarting k at 0 for each i
+	**   The next obs might need the same k, so step k back by 1,
+	**   but not if k is already 0
+	*/   
+	if (k>0) k--; /* the next obs might need the same k */
     }
 
     UNPROTECT(1);

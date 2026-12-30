@@ -113,7 +113,8 @@ agexact.fit <- function(x, y, strata, offset, init, control,
                      linear.predictors = lp,
                      residuals = resid,
                      means = agfit$means,
-                     method= 'coxph')
+                     method= 'exact',
+                     class="coxph")
     } else {
         rval <- list(coefficients  = coef,
                      var    = var,
@@ -122,7 +123,8 @@ agexact.fit <- function(x, y, strata, offset, init, control,
                      iter   = agfit$iter,
                      linear.predictors = lp,
                      means = agfit$means,
-                     method= 'coxph')
-    }       
+                     method= 'exact',
+                     class="coxph")
+    } 
     rval
 }

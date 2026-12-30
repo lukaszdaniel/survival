@@ -1,11 +1,38 @@
 \name{NEWS}
 \title{NEWS file for the survival package}
+\section{Changes in version 3.8.15}{
+  \itemize{
+    \item Correct Student-t response and deviance residuals from
+    \code{survreg()} for exact and interval-censored observations
+    (github issue 360).
+    \item Add the addtional test in test/prednew.R, from github PR 367
+    \item Add fix to coxfit5.c from PR 363, also add their tests
+    \item Implement the fix to tmerge.c in git PR 280, while adding a
+    longer comment into the code.
+    \item Update ridge(x) such that if x is a factor, it remains a
+    factor.  (PR 118). Add the all.levels option and update the help file.
+    \item survfit with \code{conf.lower="peto"} and a robust variance
+    (a cluster or id with repeated events, \code{robust=TRUE}, or
+    non-integer case weights) gave a lower confidence limit that was too
+    low: Peto's se of log(S) was paired with the se of S. git PR 365
+    \item Update and expand the aggregate.survfit methods. Add a test set.
+    \item Add the overlooked 'contrasts.arg=object$contrasts' argument
+    to model.matrix calls in survfit.coxph and survfit.coxphms. If
+    the global contrasts options were changed between the coxph fit and
+    creation of a curve, this causes the proper contrast to be
+    remembered. (Pointed out in git pull 377).  Add a test case.
+}}
 \section{Changes in version 3.8.14}{
   \itemize{
     \item Repair issues reported in pull request 266, the logse
     component of a survfit object was not always correct. (Their code
     changes were correct, but survfit.object.Rd file needed further
-    updates, and the NEWS update targeted at 3.8.13.)
+    updates, and the NEWS update retargeted to 3.8.14.)
+    \item Address git issue 365
+    \item Significant changes to survfit.coxphms to deal properly with
+    multistate coxph models that have shared baseline hazards. This
+    affected another dozen routines. The "Shared coefficients and shared
+    baselines" vignette examples that guided the changes.
 }}
 \section{Changes in version 3.8.13}{
   \itemize{
