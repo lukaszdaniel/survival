@@ -155,7 +155,7 @@ d5f0665610fdea7c8a8de470fed738f8 *man/neardate.Rd
 a8fbc208697858fdc1821d7adbbee1fc *man/myeloid.Rd
 c200f5eef33d393215e5052828a417b4 *man/survreg.distributions.Rd
 04a3cf1761485f3570f74d458e6e22aa *man/nsk.Rd
-8a41fde9e54ecd179331a40a13050686 *man/flchain.Rd
+4ac65e636be3a4f356a5c6d028f03af8 *man/flchain.Rd
 72b82b11d7eb375b16d236db3ece2fa4 *man/survival-deprecated.Rd
 e12cdf4b40fd81bf6c7690ec7a2a65dd *man/frailty.Rd
 c97c98eb98e0ebe85f1450dbb29603d7 *man/concordance.Rd
@@ -313,7 +313,7 @@ e710be5ac09f86f3c01f14a87649116e *R/print.summary.survfit.R
 7be6340761e3d31e03751b3fe8af0628 *R/ratetableold.R
 660815936af268231f5dd93957a487f2 *R/survfitcoxph.fit.R
 2ba549cbe1e7e22f2b950bbfced3a4d7 *R/residuals.survreg.R
-baa93d7201f9cf6f1db37a2dd57c375c *R/coxph.R
+c5cb723b160bfdd3dc5634ab3f44e6c5 *R/coxph.R
 5e53173ae643b044e952f0c1519924fa *R/cox.zph.R
 75549a1745b5135c31ba45ad547d2009 *R/survdiff.R
 1bc2b7f9b1220c242b86cd1a678a87ed *R/is.na.coxph.penalty.R
@@ -341,7 +341,7 @@ f3450249646dcef66f5915a3af0b5184 *R/pade.R
 0a8e305ca047126a046d9d0a506b0320 *R/residuals.survfit.R
 04071d2525cf2495b5ecb32d24486123 *R/print.summary.survfitms.R
 0fae3f84cb385673e0fb0f65adcced10 *R/survSplit.R
-94709e3c8622be67d4ac73a4d45d78ab *R/parsecovar.R
+80f35c4ebe3973f6c74a6849d17af52e *R/parsecovar.R
 b5b108a32207699de74ca5eea0ea8d38 *R/aeqSurv.R
 343b45187b3261473aa646524c7081ab *R/anova.survreg.R
 47dbb69dbc17cac97c22f28b05457f6e *R/survConcordance.fit.R
