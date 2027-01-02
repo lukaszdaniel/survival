@@ -142,9 +142,14 @@ SEXP tmerge2(SEXP id2, SEXP time1x, SEXP nid2, SEXP ntime2) {
     for (int i = 0; i < n_baseline; i++) {
 	index[i] = 0; // Default to 0, meaning no match
 
-	// Move forward in the new data until the new ID is >= current baseline ID
+	// Move forward in the new data until the new ID matches the baseline ID
 	while (k < n_new && (new_id[k] < baseline_id[i]))
 	{
+	    k++;
+	}
+	while (k < n_new && (new_id[k] == baseline_id[i]) &&
+	       (new_time[k] <= baseline_time[i])) {
+	    index[i] = k + 1;
 	    k++;
 	}
 	/* try to be efficient by not restarting k at 0 for each i

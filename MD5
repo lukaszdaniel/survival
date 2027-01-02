@@ -11,6 +11,7 @@ fc32e83bc93cdefa0426d16f33a75720 *src/chsolve5.c
 c56318ee7b0b76cb676d0833b0e59adc *src/agsurv5.c
 e88a56cc52359f1fead9dd0cb84c4f8e *src/chsolve2.c
 b76a02f0bc4df4cbf133620961dbbda8 *src/cholesky3.c
+398bfa12cbba2c03fa832d90a15e6638 *src/Makevars
 be783b22d28ba908a7542653b00e9aba *src/agscore2.c
 6289e7d8522b764a745322487a9c5d6b *src/twoclust.c
 434a8d1ab059c094172446b7462aec26 *src/coxsurv1.c
@@ -51,12 +52,12 @@ ca3443c3259490eaf58e4c929f8866f2 *src/coxdetail.c
 1ac1880c89a38f1600825ade76b8a7cc *src/coxexact.c
 f61e855604a694e3aba75b15de62ca00 *src/coxscho.c
 3bf003c36c783df18d0737b3d9c26338 *src/survfitkm.c
-ccc37ec956b23a2e91472389de72d5a1 *src/coxfit5.c
+17eee949cf8eb0857f499c9f35a68f43 *src/coxfit5.c
 4cd81fd64fb13e7bb3adf1ba70f0b319 *src/agfit5.c
 5330d21cfddf92a20de0b076be3fa8ff *src/chinv2.c
 730647497b9932b9da77a45e19b56769 *src/pyears1.c
 6e8542d47b6bcde29e24b06681e4c347 *src/survreg6.c
-544c6ef81277d81d10a0a972bf79c9ee *src/tmerge.c
+ecc195ae0e5fb4ab9963bab66a5f9fec *src/tmerge.c
 05d1afd4b3cb22a009666d83efa66791 *src/survregc1.c
 b260409c3c125bca18e75539ed9563b8 *src/cdecomp.c
 df6456928917615422ca47973c220306 *src/survfitresid.c

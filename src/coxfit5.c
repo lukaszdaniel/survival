@@ -642,6 +642,7 @@ void coxfit5c(int  *nusedx, int  *nvar, int  *strata, int  *methodx,
     **  to reset the hazard to zero 3 times, at the start of each.  The
     **  ip variable would start at 62, 51 & 29 each the start of a new stratum
     */
+    hazard = 0;
     for (ip=nused-1; ip>=0; ) {
 	if (istrat>=0 && strata[istrat] > ip) {
 	    istrat--;
